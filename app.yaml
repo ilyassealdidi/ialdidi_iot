@@ -27,7 +27,7 @@ metadata:
 spec:
   selector:
     app: app
-  type: NodePort
+  type: LoadBalancer
   ports:
   - port: 8888
     targetPort: 8888
